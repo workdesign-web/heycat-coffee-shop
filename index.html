@@ -1,0 +1,1838 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- =====================================================
+         BASIC INFORMATION
+    ====================================================== -->
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="HEYCAT Coffee Shop — Coffee, brunch, drinks, desserts and adorable cats."
+    >
+
+    <meta
+        name="keywords"
+        content="Heycat, coffee shop, cat cafe, Algeria, brunch, coffee, cats"
+    >
+
+    <meta
+        name="theme-color"
+        content="#6b3505"
+    >
+
+    <title>HEYCAT Coffee Shop — Coffee, Brunch & Cats</title>
+
+
+    <!-- =====================================================
+         GOOGLE FONTS
+    ====================================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- =====================================================
+         MAIN CSS
+    ====================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header
+        class="site-header"
+        id="header"
+    >
+
+        <a
+            href="#home"
+            class="logo"
+            aria-label="HEYCAT Coffee Shop Home"
+        >
+
+            <img
+                src="heycat_logo_white.png"
+                alt="HEYCAT Coffee Shop logo"
+                class="logo-image"
+            >
+
+        </a>
+
+
+        <button
+            type="button"
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="nav"
+        >
+            ☰
+        </button>
+
+
+        <nav
+            class="nav"
+            id="nav"
+            aria-label="Main navigation"
+        >
+
+            <a href="#home">Home</a>
+            <a href="#cats">Our Cats</a>
+            <a href="#menu">Menu</a>
+            <a href="#cafe">The Café</a>
+            <a href="#shop">Shop</a>
+            <a href="#contact">Contact</a>
+
+            <a
+                href="#contact"
+                class="nav-cta"
+            >
+                Book a Table
+                <span>🐾</span>
+            </a>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         MAIN
+    ====================================================== -->
+
+    <main>
+
+
+        <!-- =================================================
+             HERO
+        ================================================== -->
+
+        <section
+            class="hero"
+            id="home"
+        >
+
+            <div class="hero-image">
+
+                <img
+                    src="hero.png"
+                    alt="HEYCAT Coffee Shop"
+                >
+
+            </div>
+
+
+            <div class="hero-overlay"></div>
+
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    Algiers' first cat coffee shop 🐾
+                </p>
+
+                <h1>
+                    HEYCAT
+                </h1>
+
+                <p class="hero-subtitle">
+                    Coffee, cats & cozy moments.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a
+                        href="#menu"
+                        class="hero-btn primary-btn"
+                    >
+                        Discover our menu
+                    </a>
+
+                    <a
+                        href="#cats"
+                        class="hero-btn secondary-btn"
+                    >
+                        Meet our cats 🐾
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-scroll">
+
+                <span>
+                    Scroll to explore
+                </span>
+
+                <span class="scroll-arrow">
+                    ↓
+                </span>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             OUR CATS
+        ================================================== -->
+
+        <section
+            class="section cats-section"
+            id="cats"
+        >
+
+            <div class="section-intro">
+
+                <p class="eyebrow">
+                    Sweet, cute & unique 🐾
+                </p>
+
+                <h2>
+                    Meet our cats
+                </h2>
+
+                <p>
+                    Every cat has a story,
+                    and we can't wait for you
+                    to meet them.
+                </p>
+
+                <a
+                    href="#cats"
+                    class="dark-btn"
+                >
+                    See all our cats
+                    <span>🐾</span>
+                </a>
+
+            </div>
+
+
+            <!-- =================================================
+                 CATS CAROUSEL
+            ================================================== -->
+
+            <div class="cats-carousel-wrapper">
+
+
+                <!-- PREVIOUS -->
+
+                <button
+                    type="button"
+                    class="cat-arrow cat-arrow-left"
+                    id="catPrev"
+                    aria-label="Previous cats"
+                >
+                    ‹
+                </button>
+
+
+                <!-- CAROUSEL -->
+
+                <div
+                    class="cat-carousel"
+                    id="catCarousel"
+                >
+
+
+                    <!-- AMIRA -->
+
+                    <article
+                        class="cat-card"
+                        data-name="Amira"
+                        data-breed="Red Point Persian"
+                        data-personality="Acts like a princess 👑"
+                        data-vibes="So cute and classy 🤍"
+                        data-gender="A soft female 💗"
+                        data-special-trait="Graceful, elegant & always the queen ✨"
+                        data-loves="Attention, comfy spots & gentle pets 💞"
+                        data-fun-fact="She knows she’s the star of the place 🌟"
+                        data-image="amira.png"
+                        tabindex="0"
+                    >
+
+                        <div class="image-wrap">
+
+                            <img
+                                src="amira.png"
+                                alt="Amira"
+                                loading="lazy"
+                            >
+
+                            <span class="heart" aria-hidden="true">
+                                ♡
+                            </span>
+
+                        </div>
+
+                        <h3>
+                            Amira ♡
+                        </h3>
+
+                    </article>
+
+
+
+                    <!-- BOUBOULE -->
+
+                    <article
+                        class="cat-card"
+                        data-name="Bouboule"
+                        data-breed="Persian (Peki Face) – Brown Tabby"
+                        data-personality="Kind, gentle & full of love ♡"
+                        data-vibes="Sleepy king & professional napper 😴"
+                        data-loves="Chicken more than anything! 🍗"
+                        data-best-at="Melting hearts & getting all the cuddles 🥰"
+                        data-fun-fact="Will choose a cozy spot and sleep like a little queen 👑"
+                        data-image="boubole.png"
+                        tabindex="0"
+                    >
+
+                        <div class="image-wrap">
+
+                            <img
+                                src="boubole.png"
+                                alt="Bouboule"
+                                loading="lazy"
+                            >
+
+                            <span class="heart" aria-hidden="true">
+                                ♡
+                            </span>
+
+                        </div>
+
+                        <h3>
+                            Bouboule ♡
+                        </h3>
+
+                    </article>
+
+
+
+                    <!-- VIOLETTA -->
+
+                    <article
+                        class="cat-card"
+                        data-name="Violetta"
+                        data-breed="British Shorthair (Lilac)"
+                        data-personality="So calm, gentle & peaceful ♡"
+                        data-vibes="Quiet soul & master of relaxation 💭💤"
+                        data-loves="Sleeping 💤 & being alone 🐈"
+                        data-favorite-treat="Treats make her heart melt 💕"
+                        data-best-at="Enjoying peaceful moments 🌿"
+                        data-fun-fact="She doesn’t need a crowd, her own little world is enough 💜"
+                        data-image="violetta.png"
+                        tabindex="0"
+                    >
+
+                        <div class="image-wrap">
+
+                            <img
+                                src="violetta.png"
+                                alt="Violetta"
+                                loading="lazy"
+                            >
+
+                            <span class="heart" aria-hidden="true">
+                                ♡
+                            </span>
+
+                        </div>
+
+                        <h3>
+                            Violetta ♡
+                        </h3>
+
+                    </article>
+
+
+
+                    <!-- ZOLA -->
+
+                    <article
+                        class="cat-card"
+                        data-name="Zola"
+                        data-breed="Scottish Straight"
+                        data-color="Black Smoke 🖤"
+                        data-personality="So judge 😼 but so lovely 💞"
+                        data-loves="Sunlight 🌞 and food 😍"
+                        data-social="Friendly and loves people 👫"
+                        data-vibes="Elegant, independent & full of charm 🤍"
+                        data-fun-fact="Expert in judging 👀 and napping in the sun 😺"
+                        data-image="zola.png"
+                        tabindex="0"
+                    >
+
+                        <div class="image-wrap">
+
+                            <img
+                                src="zola.png"
+                                alt="Zola"
+                                loading="lazy"
+                            >
+
+                            <span class="heart" aria-hidden="true">
+                                ♡
+                            </span>
+
+                        </div>
+
+                        <h3>
+                            Zola ♡
+                        </h3>
+
+                    </article>
+
+
+
+                    <!-- SHADOW -->
+
+                    <article
+                        class="cat-card"
+                        data-name="Shadow"
+                        data-race="Scottish Fold"
+                        data-son-of="Yulia ♡"
+                        data-personality="Playful, calm & food lover ♡"
+                        data-loves="Snacks, naps & Nala 💕"
+                        data-best-friend="Choco 🐾"
+                        data-image="shadow.png"
+                        tabindex="0"
+                    >
+
+                        <div class="image-wrap">
+
+                            <img
+                                src="shadow.png"
+                                alt="Shadow"
+                                loading="lazy"
+                            >
+
+                            <span class="heart" aria-hidden="true">
+                                ♡
+                            </span>
+
+                        </div>
+
+                        <h3>
+                            Shadow ♡
+                        </h3>
+
+                    </article>
+
+
+
+                    <!-- STELLA -->
+
+                    <article
+                        class="cat-card"
+                        data-name="Stella"
+                        data-breed="Persian Half Peeky"
+                        data-color="Silver face 🤍"
+                        data-personality="So cute, so small & so playful ✨"
+                        data-loves="People & kids 💞"
+                        data-special-talent="Loves to steal your food 😋"
+                        data-fun-fact="Tiny but acts like the boss 👑"
+                        data-image="stella.png"
+                        tabindex="0"
+                    >
+
+                        <div class="image-wrap">
+
+                            <img
+                                src="stella.png"
+                                alt="Stella"
+                                loading="lazy"
+                            >
+
+                            <span class="heart" aria-hidden="true">
+                                ♡
+                            </span>
+
+                        </div>
+
+                        <h3>
+                            Stella ♡
+                        </h3>
+
+                    </article>
+
+
+
+                    <!-- SUNY -->
+
+                    <article
+                        class="cat-card"
+                        data-name="Suny"
+                        data-race="Scottish Fold"
+                        data-known-for="Defined eyes 👀"
+                        data-personality="Playful, calm & food lover ♡"
+                        data-vibes="Cool, confident & a little bossy 😎"
+                        data-fun-fact="Loves high places & sunny spots ☀️"
+                        data-image="suny.png"
+                        tabindex="0"
+                    >
+
+                        <div class="image-wrap">
+
+                            <img
+                                src="suny.png"
+                                alt="Suny"
+                                loading="lazy"
+                            >
+
+                            <span class="heart" aria-hidden="true">
+                                ♡
+                            </span>
+
+                        </div>
+
+                        <h3>
+                            Suny ♡
+                        </h3>
+
+                    </article>
+
+
+
+                    <!-- DIOR -->
+
+                    <article
+                        class="cat-card"
+                        data-name="Dior"
+                        data-breed="Persian"
+                        data-gender="A gentle male 🤍"
+                        data-personality="Calm, sweet & easygoing ♡"
+                        data-favorite-spot="Love to sleep on people’s bags 🥱"
+                        data-looks="Adorable and furry 🤍"
+                        data-fun-fact="He prefers your bag over his bed 🐱"
+                        data-image="dior.png"
+                        tabindex="0"
+                    >
+
+                        <div class="image-wrap">
+
+                            <img
+                                src="dior.png"
+                                alt="Dior"
+                                loading="lazy"
+                            >
+
+                            <span class="heart" aria-hidden="true">
+                                ♡
+                            </span>
+
+                        </div>
+
+                        <h3>
+                            Dior ♡
+                        </h3>
+
+                    </article>
+
+
+
+                    <!-- CHOCO -->
+
+                    <article
+                        class="cat-card"
+                        data-name="Choco"
+                        data-breed="Scottish Straight"
+                        data-color="Rich chocolate 🤎"
+                        data-personality="Tender, calm & loves attention ♡"
+                        data-loves="Love treats, cozy naps & warm spots 😌"
+                        data-vibes="Cool, chill & a little mysterious 😎"
+                        data-best-friend="Shadow 🐾"
+                        data-image="choco.png"
+                        tabindex="0"
+                    >
+
+                        <div class="image-wrap">
+
+                            <img
+                                src="choco.png"
+                                alt="Choco"
+                                loading="lazy"
+                            >
+
+                            <span class="heart" aria-hidden="true">
+                                ♡
+                            </span>
+
+                        </div>
+
+                        <h3>
+                            Choco ♡
+                        </h3>
+
+                    </article>
+
+
+
+                    <!-- HONEY -->
+
+                    <article
+                        class="cat-card"
+                        data-name="Honey"
+                        data-breed="Persian"
+                        data-personality="Calm, sleepy & a little nosey ♡"
+                        data-vibes="Cutie and lovely 💕"
+                        data-loves="Petting, naps & cozy spots 💤"
+                        data-fun-fact="Will quietly investigate everything 👀"
+                        data-image="honey.png"
+                        tabindex="0"
+                    >
+
+                        <div class="image-wrap">
+
+                            <img
+                                src="honey.png"
+                                alt="Honey"
+                                loading="lazy"
+                            >
+
+                            <span class="heart" aria-hidden="true">
+                                ♡
+                            </span>
+
+                        </div>
+
+                        <h3>
+                            Honey ♡
+                        </h3>
+
+                    </article>
+
+                </div>
+
+
+                <!-- NEXT -->
+
+                <button
+                    type="button"
+                    class="cat-arrow cat-arrow-right"
+                    id="catNext"
+                    aria-label="Next cats"
+                >
+                    ›
+                </button>
+
+            </div>
+
+
+            <!-- DOTS -->
+
+            <div
+                class="cat-dots"
+                id="catDots"
+                aria-label="Cat carousel navigation"
+            ></div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             MENU
+        ================================================== -->
+
+        <section
+            class="section craving-section"
+            id="menu"
+        >
+
+            <div class="center-heading">
+
+                <p class="eyebrow">
+                    Pick your mood 🐾
+                </p>
+
+                <h2>
+                    What are you craving?
+                </h2>
+
+                <p>
+                    Something cozy, something sweet
+                    or something refreshing?
+                </p>
+
+            </div>
+
+
+            <!-- MENU CATEGORIES -->
+
+            <div class="category-grid">
+
+
+                <!-- =================================================
+                     BRUNCH
+                ================================================== -->
+
+                <button
+                    type="button"
+                    class="category-card menu-category-btn"
+                    data-menu-category="brunch"
+                    data-menu-title="Brunch"
+                    data-menu-icon="🥐"
+                >
+
+                    <span class="category-icon">
+                        🥐
+                    </span>
+
+                    <h3>
+                        Brunch
+                    </h3>
+
+                    <img
+                        src="brunch.png"
+                        alt="HEYCAT brunch"
+                        loading="lazy"
+                    >
+
+                    <p>
+                        Good food, good mood
+                    </p>
+
+                    <span class="category-action">
+                        View menu →
+                    </span>
+
+
+                    <div
+                        class="menu-category-data"
+                        hidden
+                    >
+
+                        <img
+                            src="BRUNCH1.jpg"
+                            alt="HEYCAT Brunch"
+                        >
+
+                        <img
+                            src="BRUNCH2.jpg"
+                            alt="HEYCAT Brunch"
+                        >
+
+                        <img
+                            src="brunch3.jpg"
+                            alt="HEYCAT Brunch"
+                        >
+
+                        <img
+                            src="brunch4.jpg"
+                            alt="HEYCAT Brunch"
+                        >
+
+                        <img
+                            src="brunch6.jpg"
+                            alt="HEYCAT Brunch"
+                        >
+
+                        <img
+                            src="BRUNCH7.jpg"
+                            alt="HEYCAT Brunch"
+                        >
+
+                        <img
+                            src="BRUNCH8.jpg"
+                            alt="HEYCAT Brunch"
+                        >
+
+                        <img
+                            src="BRUNCH9.jpg"
+                            alt="HEYCAT Brunch"
+                        >
+
+                        <img
+                            src="BRUNCH10.jpg"
+                            alt="HEYCAT Brunch"
+                        >
+
+                        <img
+                            src="BRUNCH11.jpg"
+                            alt="HEYCAT Brunch"
+                        >
+
+                        <img
+                            src="BRUNCH12.jpg"
+                            alt="HEYCAT Brunch"
+                        >
+
+                        <img
+                            src="BRUNCH13.jpg"
+                            alt="HEYCAT Brunch"
+                        >
+
+                        <img
+                            src="BRUNCH14.jpg"
+                            alt="HEYCAT Brunch"
+                        >
+
+                        <img
+                            src="BRUNCH15.jpg"
+                            alt="HEYCAT Brunch"
+                        >
+
+                    </div>
+
+                </button>
+
+
+
+                <!-- =================================================
+                     DESSERTS
+                ================================================== -->
+
+                <button
+                    type="button"
+                    class="category-card menu-category-btn"
+                    data-menu-category="desserts"
+                    data-menu-title="Desserts"
+                    data-menu-icon="🍰"
+                >
+
+                    <span class="category-icon">
+                        🍰
+                    </span>
+
+                    <h3>
+                        Desserts
+                    </h3>
+
+                    <img
+                        src="dessrts.png"
+                        alt="HEYCAT desserts"
+                        loading="lazy"
+                    >
+
+                    <p>
+                        Sweet happiness
+                    </p>
+
+                    <span class="category-action">
+                        View menu →
+                    </span>
+
+
+                    <div
+                        class="menu-category-data"
+                        hidden
+                    >
+
+                        <img
+                            src="DESSER1.jpg"
+                            alt="HEYCAT Dessert"
+                        >
+
+                        <img
+                            src="DESSRT2.jpg"
+                            alt="HEYCAT Dessert"
+                        >
+
+                        <img
+                            src="DESSERT4.jpg"
+                            alt="HEYCAT Dessert"
+                        >
+
+                        <img
+                            src="DESSRT5.jpg"
+                            alt="HEYCAT Dessert"
+                        >
+
+                        <img
+                            src="DESSRT6.jpg"
+                            alt="HEYCAT Dessert"
+                        >
+
+                        <img
+                            src="DESSRT7.jpg"
+                            alt="HEYCAT Dessert"
+                        >
+
+                        <img
+                            src="DESSRT8.jpg"
+                            alt="HEYCAT Dessert"
+                        >
+
+                        <img
+                            src="DESSRT9.jpg"
+                            alt="HEYCAT Dessert"
+                        >
+
+                        <img
+                            src="DESSRT10.jpg"
+                            alt="HEYCAT Dessert"
+                        >
+
+                    </div>
+
+                </button>
+
+
+
+                <!-- =================================================
+                     ICE DRINKS
+                ================================================== -->
+
+                <button
+                    type="button"
+                    class="category-card menu-category-btn"
+                    data-menu-category="ice-drinks"
+                    data-menu-title="Ice Drinks"
+                    data-menu-icon="🧊"
+                >
+
+                    <span class="category-icon">
+                        🧊
+                    </span>
+
+                    <h3>
+                        Ice Drinks
+                    </h3>
+
+                    <img
+                        src="icedrinks.png"
+                        alt="HEYCAT ice drinks"
+                        loading="lazy"
+                    >
+
+                    <p>
+                        Cool & refreshing
+                    </p>
+
+                    <span class="category-action">
+                        View menu →
+                    </span>
+
+
+                    <div
+                        class="menu-category-data"
+                        hidden
+                    >
+
+                        <img
+                            src="ICED1.jpg"
+                            alt="HEYCAT Ice Drink"
+                        >
+
+                        <img
+                            src="ICED2.jpg"
+                            alt="HEYCAT Ice Drink"
+                        >
+
+                        <img
+                            src="ICED3.jpg"
+                            alt="HEYCAT Ice Drink"
+                        >
+
+                        <img
+                            src="ICED4.jpg"
+                            alt="HEYCAT Ice Drink"
+                        >
+
+                        <img
+                            src="ICED5.jpg"
+                            alt="HEYCAT Ice Drink"
+                        >
+
+                        <img
+                            src="ICED6.jpg"
+                            alt="HEYCAT Ice Drink"
+                        >
+
+                        <img
+                            src="ICED7.jpg"
+                            alt="HEYCAT Ice Drink"
+                        >
+
+                        <img
+                            src="ICED9.jpg"
+                            alt="HEYCAT Ice Drink"
+                        >
+
+                        <img
+                            src="ICED10.jpg"
+                            alt="HEYCAT Ice Drink"
+                        >
+
+                        <img
+                            src="ICED11.jpg"
+                            alt="HEYCAT Ice Drink"
+                        >
+
+                    </div>
+
+                </button>
+
+
+
+                <!-- =================================================
+                     JUICES
+                ================================================== -->
+
+                <button
+                    type="button"
+                    class="category-card menu-category-btn"
+                    data-menu-category="juices"
+                    data-menu-title="Fresh Juices"
+                    data-menu-icon="🍊"
+                >
+
+                    <span class="category-icon">
+                        🍊
+                    </span>
+
+                    <h3>
+                        Juices
+                    </h3>
+
+                    <img
+                        src="juice.png"
+                        alt="HEYCAT fresh juices"
+                        loading="lazy"
+                    >
+
+                    <p>
+                        Fresh & natural
+                    </p>
+
+                    <span class="category-action">
+                        View menu →
+                    </span>
+
+
+                    <div
+                        class="menu-category-data"
+                        hidden
+                    >
+
+                        <img
+                            src="JUICE1.jpg"
+                            alt="Fresh Orange Juice"
+                        >
+
+                        <img
+                            src="JUICE2.jpg"
+                            alt="Fresh Mango Juice"
+                        >
+
+                        <img
+                            src="JUICE3.jpg"
+                            alt="Strawberry Juice"
+                        >
+
+                        <img
+                            src="JUICE4.jpg"
+                            alt="Fresh Cocktail Juice"
+                        >
+
+                    </div>
+
+                </button>
+
+
+
+                <!-- =================================================
+                     BUBBLE DRINKS
+                ================================================== -->
+
+                <button
+                    type="button"
+                    class="category-card menu-category-btn"
+                    data-menu-category="bubble-drinks"
+                    data-menu-title="Bubble Drinks"
+                    data-menu-icon="🧋"
+                >
+
+                    <span class="category-icon">
+                        🧋
+                    </span>
+
+                    <h3>
+                        Bubble Drinks
+                    </h3>
+
+                    <img
+                        src="bubblle.png"
+                        alt="HEYCAT bubble drinks"
+                        loading="lazy"
+                    >
+
+                    <p>
+                        Fun in every sip
+                    </p>
+
+                    <span class="category-action">
+                        View menu →
+                    </span>
+
+
+                    <div
+                        class="menu-category-data"
+                        hidden
+                    >
+
+                        <img
+                            src="BUBBLE1.jpg"
+                            alt="Bubble Drink"
+                        >
+
+                        <img
+                            src="BUBBLE2.jpg"
+                            alt="Bubble Drink"
+                        >
+
+                        <img
+                            src="BUBBLE3.jpg"
+                            alt="Bubble Drink"
+                        >
+
+                        <img
+                            src="BUBBLE4.jpg"
+                            alt="Bubble Drink"
+                        >
+
+                        <img
+                            src="BUBBLE5.jpg"
+                            alt="Bubble Drink"
+                        >
+
+                    </div>
+
+                </button>
+
+
+
+                <!-- =================================================
+                     HOT DRINKS
+                ================================================== -->
+
+                <button
+                    type="button"
+                    class="category-card menu-category-btn"
+                    data-menu-category="hot-drinks"
+                    data-menu-title="Hot Drinks"
+                    data-menu-icon="☕"
+                >
+
+                    <span class="category-icon">
+                        ☕
+                    </span>
+
+                    <h3>
+                        Hot Drinks
+                    </h3>
+
+                    <img
+                        src="hotdrinks.png"
+                        alt="HEYCAT hot drinks"
+                        loading="lazy"
+                    >
+
+                    <p>
+                        Warm & cozy
+                    </p>
+
+                    <span class="category-action">
+                        View menu →
+                    </span>
+
+
+                    <div
+                        class="menu-category-data"
+                        hidden
+                    >
+
+                        <img
+                            src="HOT1.jpg"
+                            alt="Hot Coffee"
+                        >
+
+                        <img
+                            src="HOT2.jpg"
+                            alt="Cappuccino"
+                        >
+
+                        <img
+                            src="HOT3.jpg"
+                            alt="Hot Chocolate"
+                        >
+
+                        <img
+                            src="HOT4.jpg"
+                            alt="Hot Chocolate"
+                        >
+
+                        <img
+                            src="HOT6.jpg"
+                            alt="Hot Chocolate"
+                        >
+
+                        <img
+                            src="HOT7.jpg"
+                            alt="Hot Chocolate"
+                        >
+
+                        <img
+                            src="HOT8.jpg"
+                            alt="Hot Chocolate"
+                        >
+
+                        <img
+                            src="HOT9.jpg"
+                            alt="Hot Chocolate"
+                        >
+
+                    </div>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             MENU POPUP
+        ================================================== -->
+
+        <div
+            class="menu-modal"
+            id="menuModal"
+            aria-hidden="true"
+        >
+
+            <div
+                class="menu-modal-backdrop"
+                id="menuModalBackdrop"
+            ></div>
+
+
+            <div
+                class="menu-modal-content"
+                role="dialog"
+                aria-modal="true"
+                aria-labelledby="menuModalTitle"
+            >
+
+                <button
+                    type="button"
+                    class="menu-modal-close"
+                    id="closeMenuModal"
+                    aria-label="Close menu"
+                >
+                    ×
+                </button>
+
+
+                <div class="menu-modal-header">
+
+                    <span
+                        class="menu-modal-icon"
+                        id="menuModalIcon"
+                    >
+                        🐾
+                    </span>
+
+                    <div>
+
+                        <p class="eyebrow">
+                            HEYCAT MENU
+                        </p>
+
+                        <h2 id="menuModalTitle">
+                            Menu
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <div
+                    class="menu-products"
+                    id="menuProducts"
+                ></div>
+
+
+                <div class="menu-modal-footer">
+
+                    <span>
+                        Made with love at HEYCAT 🤎
+                    </span>
+
+                    <span>
+                        🐾
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+             THE CAFÉ
+        ================================================== -->
+
+        <section
+            class="cafe-section"
+            id="cafe"
+        >
+
+            <div class="cafe-image">
+
+                <img
+                    src="18.jpg"
+                    alt="HEYCAT Coffee Shop interior"
+                    loading="lazy"
+                >
+
+            </div>
+
+
+            <div class="cafe-copy">
+
+                <p class="eyebrow">
+                    More than a coffee shop 🐾
+                </p>
+
+                <h2>
+                    A cozy place
+                    <br>
+                    for you & them
+                </h2>
+
+                <p>
+                    A warm and relaxing space where
+                    great food, good coffee and adorable
+                    cats come together to create
+                    unforgettable moments.
+                </p>
+
+                <a
+                    href="#gallery"
+                    class="btn btn-primary"
+                >
+                    Discover our café
+                    <span>🐾</span>
+                </a>
+
+            </div>
+
+
+            <div class="cafe-collage">
+
+                <img
+                    src="25.jpg"
+                    alt="HEYCAT café detail"
+                    loading="lazy"
+                >
+
+                <img
+                    src="13.jpg"
+                    alt="HEYCAT café detail"
+                    loading="lazy"
+                >
+
+                <img
+                    src="17.jpg"
+                    alt="HEYCAT coffee shop bag"
+                    loading="lazy"
+                >
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             SHOP
+        ================================================== -->
+
+        <section
+            class="section shop-section"
+            id="shop"
+        >
+
+            <div class="center-heading">
+
+                <p class="eyebrow">
+                    A little something to take home 🐾
+                </p>
+
+                <h2>
+                    Take a little HEYCAT home
+                </h2>
+
+                <p>
+                    Cute little pieces for cat lovers.
+                </p>
+
+            </div>
+
+
+            <div class="shop-grid">
+
+                <article class="shop-card">
+
+                    <img
+                        src="16.jpg"
+                        alt="HEYCAT coffee shop bag"
+                        loading="lazy"
+                    >
+
+                    <h3>
+                        HEYCAT Bag
+                    </h3>
+
+                    <p>
+                        Cute • Practical • Reusable
+                    </p>
+
+                </article>
+
+
+                <article class="shop-card">
+
+                    <img
+                        src="14.jpg"
+                        alt="HEYCAT cat spoon"
+                        loading="lazy"
+                    >
+
+                    <h3>
+                        Cat Spoon
+                    </h3>
+
+                    <p>
+                        A tiny detail for your coffee moments.
+                    </p>
+
+                </article>
+
+
+                <article class="shop-card">
+
+                    <img
+                        src="20.jpg"
+                        alt="HEYCAT coffee shop product"
+                        loading="lazy"
+                    >
+
+                    <h3>
+                        HEYCAT Collection
+                    </h3>
+
+                    <p>
+                        Little pieces made for cat lovers.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             GALLERY
+        ================================================== -->
+
+        <section
+            class="section gallery-section"
+            id="gallery"
+        >
+
+            <div class="center-heading">
+
+                <p class="eyebrow">
+                    Moments & memories 🐾
+                </p>
+
+                <h2>
+                    From our little corner
+                    <br>
+                    of the internet
+                </h2>
+
+            </div>
+
+
+            <div class="gallery-grid">
+
+                <img
+                    src="21.jpg"
+                    alt="HEYCAT cat"
+                    loading="lazy"
+                >
+
+                <img
+                    src="23.jpg"
+                    alt="HEYCAT drink"
+                    loading="lazy"
+                >
+
+                <img
+                    src="cat.png"
+                    alt="HEYCAT brunch"
+                    loading="lazy"
+                >
+
+                <img
+                    src="414.jpg"
+                    alt="HEYCAT cat"
+                    loading="lazy"
+                >
+
+                <img
+                    src="int.png"
+                    alt="HEYCAT dessert"
+                    loading="lazy"
+                >
+
+                <img
+                    src="HOT3.jpg"
+                    alt="HEYCAT Coffee Shop"
+                    loading="lazy"
+                >
+
+            </div>
+
+
+            <a
+                href="https://www.instagram.com/heycat.dz/?hl=fr"
+                class="dark-btn centered-btn"
+                id="instagramLink"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Follow us on Instagram
+                <span>◎</span>
+            </a>
+
+        </section>
+
+
+
+        <!-- =================================================
+             CONTACT
+        ================================================== -->
+
+        <section
+            class="contact-section"
+            id="contact"
+        >
+
+
+            <!-- FIND US -->
+
+            <div class="contact-item">
+
+                <span class="contact-icon">
+                    ⌖
+                </span>
+
+                <h3>
+                    Find us
+                </h3>
+
+                <p>
+                    Your coffee shop address
+                    <br>
+                    Hydra ; Algiers
+                </p>
+
+                <a
+                    href="https://maps.app.goo.gl/1smEnRw2xBChZQDz9"
+                    class="contact-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    View on map ↗
+                </a>
+
+            </div>
+
+
+
+            <!-- OPENING HOURS -->
+
+            <div class="contact-item">
+
+                <span class="contact-icon">
+                    ◷
+                </span>
+
+                <h3>
+                    Opening hours
+                </h3>
+
+                <p>
+                    09:00 AM – 11:00 PM
+                </p>
+
+            </div>
+
+
+
+            <!-- CONTACT -->
+
+            <div class="contact-item">
+
+                <span class="contact-icon">
+                    ☎
+                </span>
+
+                <h3>
+                    Contact us
+                </h3>
+
+                <p>
+                    +213 XXX XX XX XX
+                </p>
+
+                <p>
+                    Chat with us on WhatsApp
+                </p>
+
+                <p>
+                    @heycat.coffee
+                </p>
+
+            </div>
+
+
+
+            <!-- BOOKING -->
+
+            <div class="contact-item booking">
+
+                <span class="contact-icon">
+                    ▣
+                </span>
+
+                <h3>
+                    Book a table
+                </h3>
+
+                <p>
+                    Walk-ins are welcome,
+                    <br>
+                    but reservations are recommended.
+                </p>
+
+                <a
+                    href="tel:+213000000000"
+                    class="contact-link"
+                >
+                    Reserve now ↗
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="footer">
+
+        <div class="footer-logo">
+
+            <img
+                src="heycat_logo_white.png"
+                alt="HEYCAT Coffee Shop"
+            >
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <span>Coffee</span>
+            <span>•</span>
+            <span>Brunch</span>
+            <span>•</span>
+            <span>Cats</span>
+            <span>•</span>
+            <span>Good vibes</span>
+
+        </div>
+
+
+        <p>
+            © 2026 HEYCAT Coffee Shop.
+            All rights reserved.
+        </p>
+
+    </footer>
+
+
+
+    <!-- =====================================================
+         LIGHTBOX
+    ====================================================== -->
+
+    <div
+        class="lightbox"
+        id="lightbox"
+        aria-hidden="true"
+    >
+
+        <button
+            type="button"
+            id="closeLightbox"
+            aria-label="Close image"
+        >
+            ×
+        </button>
+
+        <img
+            id="lightboxImage"
+            src=""
+            alt=""
+        >
+
+    </div>
+
+
+
+    <!-- =====================================================
+         CAT PROFILE POPUP
+    ====================================================== -->
+
+    <div
+        class="cat-modal"
+        id="catModal"
+        aria-hidden="true"
+    >
+
+        <div
+            class="cat-modal-backdrop"
+            id="catModalBackdrop"
+        ></div>
+
+
+        <div
+            class="cat-modal-content"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="catModalName"
+        >
+
+            <button
+                type="button"
+                class="cat-modal-close"
+                id="closeCatModal"
+                aria-label="Close cat profile"
+            >
+                ×
+            </button>
+
+
+            <div class="cat-modal-image">
+
+                <img
+                    id="modalCatImage"
+                    src=""
+                    alt=""
+                >
+
+            </div>
+
+
+            <div class="cat-modal-info">
+
+                <p class="cat-modal-label">
+                    HEYCAT RESIDENT 🐾
+                </p>
+
+
+                <h2 id="catModalName">
+                    Cat Name
+                </h2>
+
+
+                <div
+                    class="cat-info-list"
+                    id="catInfoList"
+                ></div>
+
+
+                <div class="cat-modal-footer">
+
+                    <span>
+                        Made with love at HEYCAT 🤎
+                    </span>
+
+                    <span class="cat-paw">
+                        🐾
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
